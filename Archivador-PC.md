@@ -5,7 +5,7 @@ Escrito totalmente en Java. Utiliza el mismo formato de BD que la versión para 
 
 1.0.1
 * Correcciones en elementos de UI.
-* (por hacer)Ahora guarda automáticamente los valores de entrada
+* Corregido: Ahora guarda automáticamente los valores de entrada al salir y cambiar entre categorías y entradas
 * Corregido: actualizar el nombre de la BD en la barra de título
 * Corregido: Encriptación automática de la BD al salir de la app (Si se ha abierto previamente una BD encriptada)
 
@@ -20,7 +20,7 @@ Características:
 * -Trabajo con ficheros de BD de texto plano.
 * -Encriptación del fichero cifrado de BD para una doble protección.
 * -Filtro de búsqueda
-* -Sin conección a internet. La app no posee permisos de conección a internet.
+* -Sin conexión a internet. La app no posee permisos de conexión a internet.
 * -Funcionamiento totalmente local (offline).
 * -La contraseña de descifrado/encriptado nunca se almacena.
 
