@@ -6,7 +6,7 @@ Escrito totalmente en Java. Utiliza el mismo formato de BD que la versión para 
 1.0.1
 * Correcciones en elementos de UI.
 * (por hacer)Ahora guarda automáticamente los valores de entrada
-* (por hacer) colocar el nombre de la BD en la barra de titulo
+* Corregido: actualizar el nombre de la BD en la barra de título
 
 
 1.0 (Lanzamiento inicial) 18 mayo 2021
