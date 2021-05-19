@@ -1,0 +1,26 @@
+**Welcome to the Archivador wiki!**
+
+Historial de versiones:
+
+1.0.1
+-Correcciones en elementos de UI.
+
+1.0 (Lanzamiento inicial) 18 mayo 2021
+Características:
+* -Totalmente gratis y sin anuncios.
+* -Versión de escritorio(Compatible con Windows, Linux y Mac).
+* -Interfaz fácil de gestionar, clara y sencilla.
+* -Organización intuitiva en categorias y entradas (ilimitadas).
+* -Cifrado seguro con AES-256 (mejorado).
+* -Trabajo con ficheros de BD de texto plano.
+* -Encriptación del fichero cifrado de BD para una doble protección.
+* -Filtro de búsqueda
+* -Sin conección a internet. La app no posee permisos de conección a internet.
+* -Funcionamiento totalmente local (offline).
+* -La contraseña de descifrado/encriptado nunca se almacena.
+
+
+Panel de herramientas con:
+* -Encriptación de ficheros y texto
+* -Generador de hash (SHA-512, SHA-256,MD5...)para ficheros y texto.
+* -Comprobación de hash de fichero y texto (Comprobación de integridad)
