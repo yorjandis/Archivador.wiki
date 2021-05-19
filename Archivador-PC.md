@@ -1,9 +1,12 @@
-**Welcome to the Archivador wiki!**
+La versión de Archivador para PC es multiplataforma (puede ser ejecutado en Windows, Linux y Mac)
+Escrito totalmente en Java. Utiliza el mismo formato de BD que la versión para Android
 
-Historial de versiones:
+**Historial de versiones:**
 
 1.0.1
--Correcciones en elementos de UI.
+* Correcciones en elementos de UI.
+* (por hacer)Ahora guarda automáticamente los valores de entrada
+
 
 1.0 (Lanzamiento inicial) 18 mayo 2021
 Características:
