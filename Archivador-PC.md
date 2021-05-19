@@ -7,6 +7,7 @@ Escrito totalmente en Java. Utiliza el mismo formato de BD que la versión para 
 * Correcciones en elementos de UI.
 * (por hacer)Ahora guarda automáticamente los valores de entrada
 * Corregido: actualizar el nombre de la BD en la barra de título
+* Corregido: Encriptación automática de la BD al salir de la app (Si se ha abierto previamente una BD encriptada)
 
 
 1.0 (Lanzamiento inicial) 18 mayo 2021
@@ -14,7 +15,7 @@ Características:
 * -Totalmente gratis y sin anuncios.
 * -Versión de escritorio(Compatible con Windows, Linux y Mac).
 * -Interfaz fácil de gestionar, clara y sencilla.
-* -Organización intuitiva en categorias y entradas (ilimitadas).
+* -Organización intuitiva en categorías y entradas (ilimitadas).
 * -Cifrado seguro con AES-256 (mejorado).
 * -Trabajo con ficheros de BD de texto plano.
 * -Encriptación del fichero cifrado de BD para una doble protección.
