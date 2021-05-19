@@ -1,0 +1,1 @@
+La versión para Android se publica en la Google PLay
